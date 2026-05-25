@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/v1/device/pair", "destination": "/api/pair.js" },
+    { "source": "/v1/subscription/verify", "destination": "/api/verify.js" }
+  ]
+}
+
